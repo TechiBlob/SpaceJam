@@ -1,0 +1,42 @@
+Project Starter code from https://github.com/mixandjam/StarFox-RailMovement
+Copilot and ChatGPT used throughout code, verified and modified
+Used these Internet Resources in the Making of the Game:
+https://discussions.unity.com/t/how-can-i-delay-my-code-for-half-second/878608/6
+https://discussions.unity.com/t/how-do-i-create-a-delay-in-c-script/885537/8
+https://discussions.unity.com/t/what-is-the-best-way-to-delay-a-function/816047/7
+https://discussions.unity.com/t/how-to-change-the-colour-of-a-slider-based-on-its-current-value/602926
+https://discussions.unity.com/t/change-color-of-slider/878806/3
+https://discussions.unity.com/t/starting-ui-elements-as-inactive/780364/5
+https://discussions.unity.com/t/how-do-you-enable-and-disable-other-gameobjects-with-script/728617
+https://discussions.unity.com/t/why-cant-i-set-ui-gameobject-to-active-via-script/846234/4
+https://discussions.unity.com/t/turning-on-enable-ui-image/921143/2
+https://discussions.unity.com/t/how-do-i-disable-and-enable-the-input-system/851651/5
+https://docs.unity3d.com/6000.3/Documentation/ScriptReference/Mathf.Round.html
+https://www.reddit.com/r/Unity3D/comments/qz1tbv/ui_elements_for_in_game_3d_objects/
+https://medium.com/@pkillman2000/creating-a-progress-bar-w-new-unity-input-system-f7b5b4bf9d1d
+https://discussions.unity.com/t/why-do-i-have-materialpropertyblock-is-used-to-modify-these-values-on-all-materials/657257/10
+https://www.reddit.com/r/SoloDevelopment/comments/1d7wmfu/shader_components_blocked_in_inspector_how_to_get/
+https://discussions.unity.com/t/making-object-transparent-when-its-between-player-and-camera-by-changing-material/736815/4
+https://discussions.unity.com/t/how-to-fade-out-object-after-some-time-on-collision/795628/2
+https://discussions.unity.com/t/fade-out-object-s-on-collision/396223/2
+https://discussions.unity.com/t/how-do-i-make-a-5-seconds-delay-before-running-the-next-line-of-code/860298/4
+https://discussions.unity.com/t/how-to-make-sprite-not-bounce-on-collision-2d/88003/7
+https://discussions.unity.com/t/solved-correct-way-to-move-a-rigidbody-with-input/835512
+https://discussions.unity.com/t/i-need-help-with-my-rigidbody/905770/3
+https://docs.unity3d.com/ScriptReference/Rigidbody.html
+https://discussions.unity.com/t/question-about-modifying-propertyfields-inside-a-custom-inspector/949327
+https://discussions.unity.com/t/if-there-is-no-collision/812962/7
+https://discussions.unity.com/t/how-do-you-get-the-x-y-and-z-position-of-a-game-object/845139/6
+https://stackoverflow.com/questions/61319655/set-z-transform-position-of-an-instantiated-gameobject-sprite-in-unity
+https://discussions.unity.com/t/how-to-set-z-axis-to-0/780986/4
+https://discussions.unity.com/t/is-there-a-way-to-check-if-you-are-not-colliding-with-something-in-a-script/924206/3
+https://discussions.unity.com/t/how-to-detect-if-not-colliding/169791/2
+https://discussions.unity.com/t/how-to-stop-a-rigidbody-from-bouncing-off-when-colliding/74711/2
+https://discussions.unity.com/t/how-do-i-stop-a-projectile-cold-when-colliding-with-another-object-projectile-shifts-on-contact/71769/2
+https://discussions.unity.com/t/how-to-stop-a-rigidbody-from-bouncing-off-when-colliding/74711
+https://discussions.unity.com/t/simple-collision-detection-blocking-movement/443131/17
+https://discussions.unity.com/t/how-do-i-add-collision-to-my-object/535749/2
+3D Models by Sean Harvey (team)
+Sounds from 99sounds.com
+Fonts from Fontspace.com
+Faces from Google Images
