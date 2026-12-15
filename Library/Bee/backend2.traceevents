@@ -1,0 +1,977 @@
+{ "cat":"", "pid":12345, "tid":0, "ts":0, "ph":"M", "name":"process_name", "args": { "name":"bee_backend" } }
+,{ "pid":12345, "tid":0, "ts":1773491742444306, "dur":59389, "ph":"X", "name": "DriverInitData",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1773491742503705, "dur":199, "ph":"X", "name": "RemoveStaleOutputs",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1773491742504002, "dur":82, "ph":"X", "name": "Tundra",  "args": { "detail":"PrepareNodes" }}
+,{ "pid":12345, "tid":0, "ts":1773491742504085, "dur":538, "ph":"X", "name": "BuildQueueInit",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1773491742510822, "dur":66, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"WriteText Library/Bee/artifacts/csharpactions/System.Configuration-FeaturesChecked.txt_nqsf.info" }}
+,{ "pid":12345, "tid":0, "ts":1773491742504643, "dur":11059, "ph":"X", "name": "EnqueueRequestedNodes",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1773491742515709, "dur":2680671, "ph":"X", "name": "WaitForBuildFinished", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1773491745196381, "dur":119, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1773491745196522, "dur":125, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1773491745196734, "dur":96, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1773491745197019, "dur":2551, "ph":"X", "name": "Tundra",  "args": { "detail":"Write AllBuiltNodes" }}
+,{ "pid":12345, "tid":1, "ts":1773491742504633, "dur":11083, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1773491742520175, "dur":612, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"../../../../../Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/Tools/BuildPipeline" }}
+,{ "pid":12345, "tid":1, "ts":1773491742520808, "dur":614, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/il2cpp/build/deploy" }}
+,{ "pid":12345, "tid":1, "ts":1773491742521423, "dur":4191, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/il2cpp/libil2cpp" }}
+,{ "pid":12345, "tid":1, "ts":1773491742525615, "dur":67, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport" }}
+,{ "pid":12345, "tid":1, "ts":1773491742525682, "dur":936, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/win64_player_nondevelopment_mono" }}
+,{ "pid":12345, "tid":1, "ts":1773491742526667, "dur":158, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/Tools/BuildPipeline" }}
+,{ "pid":12345, "tid":1, "ts":1773491742526825, "dur":1533, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"Library/PlayerDataCache/Win642/Data" }}
+,{ "pid":12345, "tid":1, "ts":1773491742515722, "dur":12726, "ph":"X", "name": "CheckDagSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1773491742528461, "dur":55, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"WriteResponseFile Library/Bee/artifacts/rsp/17018156256762781758.rsp" }}
+,{ "pid":12345, "tid":1, "ts":1773491742528517, "dur":252, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1773491742529098, "dur":200, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742529301, "dur":281, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Cinemachine.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742529583, "dur":64, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Purchasing.Common.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742529650, "dur":53, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.AI.Navigation.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742529753, "dur":176, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Burst.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742529932, "dur":240, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Collections.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742530222, "dur":394, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Mathematics.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742530620, "dur":59, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Multiplayer.Center.Common.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742530682, "dur":119, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Postprocessing.Runtime.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742530806, "dur":67, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.ProBuilder.Csg.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742530874, "dur":225, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.ProBuilder.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742531103, "dur":104, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.ProBuilder.KdTree.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742531220, "dur":67, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.ProBuilder.Poly2Tri.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742531335, "dur":644, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.RenderPipelines.Core.Runtime.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742531984, "dur":72, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.RenderPipelines.Core.Runtime.Shared.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742532107, "dur":175, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.RenderPipelines.GPUDriven.Runtime.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742532286, "dur":52, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742532341, "dur":73, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Services.Analytics.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742532710, "dur":71, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Services.Core.Internal.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742532953, "dur":52, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Services.Core.Threading.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742533008, "dur":285, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742533298, "dur":155, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742533455, "dur":89, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.UnifiedRayTracing.Runtime.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742533547, "dur":61, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\UnityEngine.Advertisements.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742533612, "dur":52, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\UnityEngine.Purchasing.AppleCore.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742533749, "dur":52, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\UnityEngine.Purchasing.Codeless.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742533804, "dur":99, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\UnityEngine.Purchasing.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742533905, "dur":84, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\UnityEngine.Purchasing.SecurityCore.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742533992, "dur":166, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\UnityEngine.Purchasing.Stores.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742534167, "dur":92, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\UnityEngine.Purchasing.WinRTCore.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742534261, "dur":225, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491742535040, "dur":80, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\artifacts\\UnityLinkerInputs\\MethodsToPreserve.xml" }}
+,{ "pid":12345, "tid":1, "ts":1773491742535244, "dur":99, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\artifacts\\UnityLinkerInputs\\EditorToUnityLinkerData.json" }}
+,{ "pid":12345, "tid":1, "ts":1773491742528777, "dur":6870, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"UnityLinker C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/SpaceJam/Library/Bee/artifacts/unitylinker_dwek.traceevents" }}
+,{ "pid":12345, "tid":1, "ts":1773491742535648, "dur":7304, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1773491742556944, "dur":10224, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"GenerateNativePluginsForAssemblies Library/Bee/artifacts/WinPlayerBuildProgram/AsyncPluginsFromLinker" }}
+,{ "pid":12345, "tid":1, "ts":1773491742571641, "dur":2602178, "ph":"X", "name": "GenerateNativePluginsForAssemblies",  "args": { "detail":"Library/Bee/artifacts/WinPlayerBuildProgram/AsyncPluginsFromLinker" }}
+,{ "pid":12345, "tid":1, "ts":1773491745174104, "dur":20962, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\AsyncPluginsFromLinker\\x86_64\\lib_burst_generated.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491745174084, "dur":20984, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Plugins/x86_64/lib_burst_generated.dll" }}
+,{ "pid":12345, "tid":1, "ts":1773491745195530, "dur":777, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Plugins/x86_64/lib_burst_generated.dll" }}
+,{ "pid":12345, "tid":2, "ts":1773491742504741, "dur":11086, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1773491742515832, "dur":1736, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1773491742517568, "dur":1066, "ph":"X", "name": "File",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\6000.3.10f1\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\Microsoft.Build.Tasks.v4.0.dll" }}
+,{ "pid":12345, "tid":2, "ts":1773491742517568, "dur":3153, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1773491742520722, "dur":8045, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1773491742528770, "dur":150, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1773491742528942, "dur":484, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1773491742529428, "dur":80, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1773491742529509, "dur":82, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"WriteText Library/Bee/artifacts/csharpactions/UnityEngine.CoreModule-FeaturesChecked.txt_ezkd.info" }}
+,{ "pid":12345, "tid":2, "ts":1773491742529593, "dur":288, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1773491742529882, "dur":192, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"WriteText Library/Bee/artifacts/csharpactions/UnityEngine.AccessibilityModule-FeaturesChecked.txt_tops.info" }}
+,{ "pid":12345, "tid":2, "ts":1773491742530076, "dur":170, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":2, "ts":1773491742530428, "dur":62, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1773491742542337, "dur":4282, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":2, "ts":1773491742546699, "dur":12597, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/sharedassets1.resource" }}
+,{ "pid":12345, "tid":2, "ts":1773491742559346, "dur":147, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.VFXModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":2, "ts":1773491742559494, "dur":431, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1773491742560308, "dur":149, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1773491742560772, "dur":63, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.AdaptivePerformanceModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1773491742565197, "dur":5704, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.AdaptivePerformanceModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1773491742570904, "dur":100, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.MultiplayerModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":2, "ts":1773491742571005, "dur":74, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1773491742572046, "dur":125, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1773491742572400, "dur":112, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1773491742572770, "dur":64, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/Unity.Postprocessing.Runtime-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":2, "ts":1773491742572835, "dur":165, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1773491742573247, "dur":76, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1773491742573663, "dur":6385, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.PerformanceReportingModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1773491742580085, "dur":8183, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.ProBuilder.Poly2Tri.dll" }}
+,{ "pid":12345, "tid":2, "ts":1773491742588283, "dur":8025, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.Services.Core.Threading.dll" }}
+,{ "pid":12345, "tid":2, "ts":1773491742596326, "dur":7045, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.Services.Core.Device.dll" }}
+,{ "pid":12345, "tid":2, "ts":1773491742603514, "dur":9390, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1773491742612928, "dur":5734, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.Mathematics.dll" }}
+,{ "pid":12345, "tid":2, "ts":1773491742618702, "dur":207, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1773491742619568, "dur":90, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/Unity.ProBuilder.Csg-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":2, "ts":1773491742619658, "dur":415, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1773491742620865, "dur":536, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1773491742622674, "dur":2598, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.UnityWebRequestModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1773491742625284, "dur":6871, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.CrashReportingModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1773491742633672, "dur":3772, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/c7/c7668a01bebb413904a76aa6c7c53ef6.rgb" }}
+,{ "pid":12345, "tid":2, "ts":1773491742639613, "dur":2930, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/6b/6bb2181be6df17d5a1bdddec4d309ed9.vis" }}
+,{ "pid":12345, "tid":2, "ts":1773491742643155, "dur":2856, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/5a/5a3c11361e70fe2798bb22f7c6b7bf59.rsc.sse" }}
+,{ "pid":12345, "tid":2, "ts":1773491742647432, "dur":3072, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/10/10d50f13d094833c9ccb14cdfc279922.ecm" }}
+,{ "pid":12345, "tid":2, "ts":1773491742653930, "dur":7979, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/f2/f2af1cbb711ae235d31735bb796cbe2a.rsc.sse" }}
+,{ "pid":12345, "tid":2, "ts":1773491742668582, "dur":151, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1773491742661999, "dur":6770, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/a8/a86a506120f8eaf04b3ac3cca7eb0767.rgb" }}
+,{ "pid":12345, "tid":2, "ts":1773491742669311, "dur":4581, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/64/640eb1c476b3fb34434188973ef737b2.caw" }}
+,{ "pid":12345, "tid":2, "ts":1773491742675201, "dur":4878, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/17/17f8c6efa3b3fd760d635812e632d17f.rgb" }}
+,{ "pid":12345, "tid":2, "ts":1773491742680167, "dur":2516226, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1773491742504830, "dur":11293, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1773491742516128, "dur":2943, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1773491742519072, "dur":2037, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1773491742521109, "dur":7816, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1773491742528939, "dur":124, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1773491742529070, "dur":90, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1773491742529188, "dur":311, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1773491742529509, "dur":94, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1773491742529609, "dur":180, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1773491742529795, "dur":98, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1773491742529898, "dur":81, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1773491742529984, "dur":77, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1773491742530065, "dur":125, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":3, "ts":1773491742541695, "dur":2407, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":3, "ts":1773491742544193, "dur":58, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail.exe" }}
+,{ "pid":12345, "tid":3, "ts":1773491742544270, "dur":4066, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail.exe" }}
+,{ "pid":12345, "tid":3, "ts":1773491742552443, "dur":3839, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Resources/unity_builtin_extra" }}
+,{ "pid":12345, "tid":3, "ts":1773491742567108, "dur":3217, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/f2/f2af1cbb711ae235d31735bb796cbe2a.iws.sse" }}
+,{ "pid":12345, "tid":3, "ts":1773491742570485, "dur":113, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1773491742570939, "dur":329, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1773491742571831, "dur":26707, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/DOTween.dll" }}
+,{ "pid":12345, "tid":3, "ts":1773491742598555, "dur":7929, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.AudioModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1773491742606499, "dur":9098, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1773491742615612, "dur":5335, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1773491742620965, "dur":2187, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":3, "ts":1773491742623197, "dur":246, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1773491742623946, "dur":190, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1773491742624647, "dur":188, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1773491742625267, "dur":6081, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.Purchasing.AppleCore.dll" }}
+,{ "pid":12345, "tid":3, "ts":1773491742633521, "dur":4127, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/d8/d81b530e21b0db3e74edc0b393455eb5.iws.sse" }}
+,{ "pid":12345, "tid":3, "ts":1773491742639898, "dur":3709, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/6b/6bb2181be6df17d5a1bdddec4d309ed9.ecm" }}
+,{ "pid":12345, "tid":3, "ts":1773491742644444, "dur":2276, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/4e/4e4f68afa6a324f2aaa977c7949c0a6a.vis" }}
+,{ "pid":12345, "tid":3, "ts":1773491742647489, "dur":2983, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/0f/0f24e02e95c2c943facfadb06421f262.vis" }}
+,{ "pid":12345, "tid":3, "ts":1773491742653793, "dur":7746, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/f2/f2af1cbb711ae235d31735bb796cbe2a.rgb" }}
+,{ "pid":12345, "tid":3, "ts":1773491742661661, "dur":6902, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/a8/a86a506120f8eaf04b3ac3cca7eb0767.rsc.sse" }}
+,{ "pid":12345, "tid":3, "ts":1773491742668612, "dur":452, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1773491742669352, "dur":4705, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/64/640eb1c476b3fb34434188973ef737b2.ecm" }}
+,{ "pid":12345, "tid":3, "ts":1773491742674339, "dur":3921, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/17/17f8c6efa3b3fd760d635812e632d17f.ecm" }}
+,{ "pid":12345, "tid":3, "ts":1773491742678558, "dur":2745, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/09/099accd965effeaeef6224b24a6a9e32.ecm" }}
+,{ "pid":12345, "tid":3, "ts":1773491742681347, "dur":2515034, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1773491742504646, "dur":11078, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1773491742515728, "dur":1330, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1773491742518337, "dur":520, "ph":"X", "name": "File",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\6000.3.10f1\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Reactive.Experimental.dll" }}
+,{ "pid":12345, "tid":4, "ts":1773491742517059, "dur":2373, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1773491742519432, "dur":1559, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1773491742520991, "dur":7461, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1773491742528474, "dur":100, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1773491742528642, "dur":51, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1773491742528851, "dur":225, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1773491742529084, "dur":106, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1773491742529196, "dur":242, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1773491742529443, "dur":157, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1773491742529639, "dur":112, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1773491742529758, "dur":122, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1773491742529911, "dur":183, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1773491742530099, "dur":125, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":4, "ts":1773491742542398, "dur":5873, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":4, "ts":1773491742548372, "dur":6298, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/ScriptingAssemblies.json" }}
+,{ "pid":12345, "tid":4, "ts":1773491742554737, "dur":11037, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/globalgamemanagers" }}
+,{ "pid":12345, "tid":4, "ts":1773491742566062, "dur":6957, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/System.Drawing.dll" }}
+,{ "pid":12345, "tid":4, "ts":1773491742573065, "dur":133, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1773491742573556, "dur":5927, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1773491742579504, "dur":8374, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1773491742587895, "dur":7602, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.ContentLoadModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1773491742595518, "dur":7221, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.AMDModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1773491742602801, "dur":8294, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1773491742611115, "dur":6950, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.Analytics.DataPrivacy.dll" }}
+,{ "pid":12345, "tid":4, "ts":1773491742618107, "dur":270, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1773491742618951, "dur":398, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1773491742620166, "dur":61, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.ShaderVariantAnalyticsModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":4, "ts":1773491742620228, "dur":417, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1773491742621593, "dur":781, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1773491742623138, "dur":240, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1773491742623858, "dur":326, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1773491742624728, "dur":196, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1773491742625212, "dur":6792, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.Services.Core.Environments.dll" }}
+,{ "pid":12345, "tid":4, "ts":1773491742633595, "dur":3775, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/c7/c7668a01bebb413904a76aa6c7c53ef6.rsc.sse" }}
+,{ "pid":12345, "tid":4, "ts":1773491742639992, "dur":1860, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/83/834b912a6d107834985a94b67f0d5ac3.caw" }}
+,{ "pid":12345, "tid":4, "ts":1773491742642170, "dur":2981, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/62/626f1630b910dd0c999239d90b5fcf7b.ecm" }}
+,{ "pid":12345, "tid":4, "ts":1773491742646732, "dur":2878, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/17/17f8c6efa3b3fd760d635812e632d17f.ecm" }}
+,{ "pid":12345, "tid":4, "ts":1773491742650123, "dur":4440, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/07/0777a0be598a4f7c4574b9a925956b72.rsc.sse" }}
+,{ "pid":12345, "tid":4, "ts":1773491742656098, "dur":9801, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/d8/d81b530e21b0db3e74edc0b393455eb5.caw" }}
+,{ "pid":12345, "tid":4, "ts":1773491742668671, "dur":5339, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/6b/6bb2181be6df17d5a1bdddec4d309ed9.ecm" }}
+,{ "pid":12345, "tid":4, "ts":1773491742675183, "dur":4834, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/17/17f8c6efa3b3fd760d635812e632d17f.iws.sse" }}
+,{ "pid":12345, "tid":4, "ts":1773491742680064, "dur":2204, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/07/0777a0be598a4f7c4574b9a925956b72.caw" }}
+,{ "pid":12345, "tid":4, "ts":1773491742682308, "dur":2514203, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1773491742504677, "dur":11067, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1773491742515749, "dur":2891, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1773491742518641, "dur":1919, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1773491742520560, "dur":8277, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1773491742528841, "dur":358, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1773491742529205, "dur":277, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1773491742529495, "dur":244, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1773491742529745, "dur":85, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1773491742529835, "dur":75, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1773491742529915, "dur":85, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1773491742530004, "dur":76, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1773491742530084, "dur":283, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":5, "ts":1773491742542421, "dur":4807, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":5, "ts":1773491742547374, "dur":13941, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/sharedassets0.resource" }}
+,{ "pid":12345, "tid":5, "ts":1773491742561371, "dur":104, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/Unity.Services.Core.Scheduler-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":5, "ts":1773491742561477, "dur":174, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1773491742561951, "dur":106, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/Unity.Services.Analytics-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":5, "ts":1773491742562058, "dur":112, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1773491742562436, "dur":154, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.UnityAnalyticsCommonModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":5, "ts":1773491742562592, "dur":184, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1773491742565189, "dur":3178, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":5, "ts":1773491742568385, "dur":7611, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/System.Xml.dll" }}
+,{ "pid":12345, "tid":5, "ts":1773491742576038, "dur":93, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1773491742576274, "dur":7695, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.ScreenCaptureModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1773491742583985, "dur":7402, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.Services.Core.Telemetry.dll" }}
+,{ "pid":12345, "tid":5, "ts":1773491742591403, "dur":6928, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.ARModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1773491742598342, "dur":291, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1773491742598637, "dur":7760, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.DirectorModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1773491742606413, "dur":7392, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.RenderAs2DModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1773491742613845, "dur":68, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1773491742614064, "dur":59, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1773491742614300, "dur":146, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1773491742614697, "dur":56, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1773491742615109, "dur":101, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1773491742615459, "dur":82, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1773491742616344, "dur":314, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1773491742617359, "dur":6640, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/mscorlib.dll" }}
+,{ "pid":12345, "tid":5, "ts":1773491742624042, "dur":386, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1773491742624897, "dur":6803, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":5, "ts":1773491742633527, "dur":3957, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/d8/d81b530e21b0db3e74edc0b393455eb5.caw" }}
+,{ "pid":12345, "tid":5, "ts":1773491742639911, "dur":4138, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/6b/6bb2181be6df17d5a1bdddec4d309ed9.rsc.sse" }}
+,{ "pid":12345, "tid":5, "ts":1773491742645525, "dur":2054, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/4e/4e4f68afa6a324f2aaa977c7949c0a6a.ecm" }}
+,{ "pid":12345, "tid":5, "ts":1773491742647758, "dur":3263, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/0f/0f24e02e95c2c943facfadb06421f262.caw" }}
+,{ "pid":12345, "tid":5, "ts":1773491742654247, "dur":9823, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/f2/f2af1cbb711ae235d31735bb796cbe2a.ecm" }}
+,{ "pid":12345, "tid":5, "ts":1773491742667565, "dur":3712, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/83/834b912a6d107834985a94b67f0d5ac3.rgb" }}
+,{ "pid":12345, "tid":5, "ts":1773491742672080, "dur":3978, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/5a/5a3c11361e70fe2798bb22f7c6b7bf59.vis" }}
+,{ "pid":12345, "tid":5, "ts":1773491742676490, "dur":4119, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/0f/0f24e02e95c2c943facfadb06421f262.vis" }}
+,{ "pid":12345, "tid":5, "ts":1773491742680644, "dur":2515744, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1773491742504700, "dur":11053, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1773491742515758, "dur":1012, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1773491742516771, "dur":1471, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1773491742518243, "dur":548, "ph":"X", "name": "File",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\6000.3.10f1\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\Facades\\System.Reflection.dll" }}
+,{ "pid":12345, "tid":6, "ts":1773491742518243, "dur":2071, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1773491742520314, "dur":8284, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1773491742528600, "dur":189, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1773491742528796, "dur":100, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1773491742528903, "dur":92, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1773491742529001, "dur":98, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1773491742529104, "dur":368, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1773491742529508, "dur":238, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1773491742529753, "dur":195, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1773491742529953, "dur":298, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1773491742530257, "dur":115, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":6, "ts":1773491742542269, "dur":4754, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":6, "ts":1773491742547127, "dur":8057, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/sharedassets1.assets" }}
+,{ "pid":12345, "tid":6, "ts":1773491742567149, "dur":2879, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/f2/f2af1cbb711ae235d31735bb796cbe2a.vis" }}
+,{ "pid":12345, "tid":6, "ts":1773491742570078, "dur":6155, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":6, "ts":1773491742576247, "dur":6982, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.NVIDIAModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1773491742583269, "dur":8680, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.LocalizationModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1773491742591965, "dur":6676, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.ProBuilder.Csg.dll" }}
+,{ "pid":12345, "tid":6, "ts":1773491742598658, "dur":7413, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.UmbraModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1773491742606103, "dur":7206, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.Postprocessing.Runtime.dll" }}
+,{ "pid":12345, "tid":6, "ts":1773491742613323, "dur":5336, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.Purchasing.SecurityStub.dll" }}
+,{ "pid":12345, "tid":6, "ts":1773491742618676, "dur":3853, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.GraphicsStateCollectionSerializerModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1773491742622572, "dur":393, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1773491742623572, "dur":252, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1773491742624451, "dur":6018, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.RenderPipelines.GPUDriven.Runtime.dll" }}
+,{ "pid":12345, "tid":6, "ts":1773491742632710, "dur":3879, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/e3/e38d6f18d7d214f2669b34502825f2e6.iws.sse" }}
+,{ "pid":12345, "tid":6, "ts":1773491742638122, "dur":3399, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/83/834b912a6d107834985a94b67f0d5ac3.rsc.sse" }}
+,{ "pid":12345, "tid":6, "ts":1773491742642172, "dur":2429, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/62/626f1630b910dd0c999239d90b5fcf7b.rgb" }}
+,{ "pid":12345, "tid":6, "ts":1773491742646145, "dur":2954, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/17/17f8c6efa3b3fd760d635812e632d17f.vis" }}
+,{ "pid":12345, "tid":6, "ts":1773491742649235, "dur":2740, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/09/099accd965effeaeef6224b24a6a9e32.rgb" }}
+,{ "pid":12345, "tid":6, "ts":1773491742654111, "dur":11364, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/e3/e38d6f18d7d214f2669b34502825f2e6.rsc.sse" }}
+,{ "pid":12345, "tid":6, "ts":1773491742668663, "dur":5463, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/6b/6bb2181be6df17d5a1bdddec4d309ed9.rgb" }}
+,{ "pid":12345, "tid":6, "ts":1773491742674355, "dur":4890, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/17/17f8c6efa3b3fd760d635812e632d17f.caw" }}
+,{ "pid":12345, "tid":6, "ts":1773491742679594, "dur":2234, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/07/0777a0be598a4f7c4574b9a925956b72.rgb" }}
+,{ "pid":12345, "tid":6, "ts":1773491742681864, "dur":2514494, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1773491742504729, "dur":11035, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1773491742517498, "dur":573, "ph":"X", "name": "File",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\6000.3.10f1\\Editor\\Data\\il2cpp\\build\\deploy\\System.Security.Principal.Windows.dll" }}
+,{ "pid":12345, "tid":7, "ts":1773491742515772, "dur":2503, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1773491742518276, "dur":2045, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1773491742520321, "dur":8143, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1773491742528475, "dur":162, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1773491742528646, "dur":589, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1773491742529243, "dur":142, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1773491742529388, "dur":171, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1773491742529608, "dur":92, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1773491742529703, "dur":248, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1773491742529957, "dur":113, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1773491742530075, "dur":112, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":7, "ts":1773491742539052, "dur":3870, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":7, "ts":1773491742543008, "dur":141, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":7, "ts":1773491742543856, "dur":4468, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":7, "ts":1773491742548404, "dur":10633, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/RuntimeInitializeOnLoads.json" }}
+,{ "pid":12345, "tid":7, "ts":1773491742559105, "dur":57, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/System.IO.Compression-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":7, "ts":1773491742559164, "dur":154, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1773491742559538, "dur":164, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.AMDModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":7, "ts":1773491742559704, "dur":124, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1773491742560057, "dur":69, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1773491742564481, "dur":3629, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1773491742568129, "dur":6496, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":7, "ts":1773491742574630, "dur":54, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/System-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":7, "ts":1773491742574685, "dur":147, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1773491742575088, "dur":88, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1773491742575359, "dur":71, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1773491742575676, "dur":120, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1773491742575987, "dur":107, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1773491742576408, "dur":7557, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.Purchasing.Codeless.dll" }}
+,{ "pid":12345, "tid":7, "ts":1773491742583981, "dur":7768, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1773491742591809, "dur":6781, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.VRModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1773491742598604, "dur":7101, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.VideoModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1773491742605720, "dur":7605, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.Services.Core.Internal.dll" }}
+,{ "pid":12345, "tid":7, "ts":1773491742613375, "dur":127, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1773491742613722, "dur":80, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1773491742613984, "dur":58, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1773491742614198, "dur":95, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1773491742614566, "dur":61, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1773491742614771, "dur":61, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1773491742615085, "dur":75, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/System.Core-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":7, "ts":1773491742615161, "dur":357, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1773491742616595, "dur":188, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1773491742617756, "dur":290, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1773491742618779, "dur":4479, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.RenderPipelines.Core.Runtime.dll" }}
+,{ "pid":12345, "tid":7, "ts":1773491742623308, "dur":212, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1773491742624028, "dur":6257, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/System.dll" }}
+,{ "pid":12345, "tid":7, "ts":1773491742631277, "dur":3423, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/e3/e38d6f18d7d214f2669b34502825f2e6.vis" }}
+,{ "pid":12345, "tid":7, "ts":1773491742635223, "dur":2369, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/bc/bca1bb017e08aac6df33d3b35b82a551.rpc.sse" }}
+,{ "pid":12345, "tid":7, "ts":1773491742639897, "dur":3475, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/6b/6bb2181be6df17d5a1bdddec4d309ed9.iws.sse" }}
+,{ "pid":12345, "tid":7, "ts":1773491742643418, "dur":2706, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/5a/5a3c11361e70fe2798bb22f7c6b7bf59.caw" }}
+,{ "pid":12345, "tid":7, "ts":1773491742647414, "dur":2850, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/10/10d50f13d094833c9ccb14cdfc279922.caw" }}
+,{ "pid":12345, "tid":7, "ts":1773491742650618, "dur":3826, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/07/0777a0be598a4f7c4574b9a925956b72.caw" }}
+,{ "pid":12345, "tid":7, "ts":1773491742656036, "dur":9041, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/d8/d81b530e21b0db3e74edc0b393455eb5.ecm" }}
+,{ "pid":12345, "tid":7, "ts":1773491742668503, "dur":5166, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/6b/6bb2181be6df17d5a1bdddec4d309ed9.vis" }}
+,{ "pid":12345, "tid":7, "ts":1773491742674548, "dur":4995, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/17/17f8c6efa3b3fd760d635812e632d17f.rsc.sse" }}
+,{ "pid":12345, "tid":7, "ts":1773491742679652, "dur":2328, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/07/0777a0be598a4f7c4574b9a925956b72.iws.sse" }}
+,{ "pid":12345, "tid":7, "ts":1773491742682053, "dur":2514357, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742504781, "dur":11126, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742516909, "dur":630, "ph":"X", "name": "File",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\6000.3.10f1\\Editor\\Data\\il2cpp\\build\\deploy\\System.Reflection.Emit.dll" }}
+,{ "pid":12345, "tid":8, "ts":1773491742515911, "dur":2592, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742518504, "dur":1375, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742519879, "dur":1452, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742521332, "dur":7537, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742529039, "dur":102, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742529147, "dur":182, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742529335, "dur":159, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742529503, "dur":92, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742529601, "dur":379, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742529985, "dur":274, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742530264, "dur":113, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":8, "ts":1773491742544080, "dur":4490, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":8, "ts":1773491742548662, "dur":6773, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/level2" }}
+,{ "pid":12345, "tid":8, "ts":1773491742567121, "dur":3004, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/f2/f2af1cbb711ae235d31735bb796cbe2a.rsc.sse" }}
+,{ "pid":12345, "tid":8, "ts":1773491742570171, "dur":52, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/Unity.Services.Core.Environments.Internal-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":8, "ts":1773491742570224, "dur":200, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742570797, "dur":113, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742571124, "dur":80, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742571816, "dur":175, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742572273, "dur":119, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742572718, "dur":84, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742572997, "dur":85, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742573295, "dur":6927, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.Collections.LowLevel.ILSupport.dll" }}
+,{ "pid":12345, "tid":8, "ts":1773491742588172, "dur":68, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742580237, "dur":8014, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.UnityConnectModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1773491742588266, "dur":8759, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.MultiplayerModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1773491742597043, "dur":8059, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.InsightsModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1773491742605141, "dur":8670, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1773491742613813, "dur":132, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.VehiclesModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":8, "ts":1773491742613946, "dur":179, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742614366, "dur":79, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/System.Net.Http-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":8, "ts":1773491742614446, "dur":80, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742614952, "dur":82, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742615227, "dur":67, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742615519, "dur":145, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742616633, "dur":206, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742618077, "dur":271, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742618903, "dur":382, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742620034, "dur":459, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742621285, "dur":744, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742622990, "dur":2899, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.SharedInternalsModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1773491742625933, "dur":85, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742626201, "dur":71, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742626441, "dur":62, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742626678, "dur":68, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742626919, "dur":60, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742627235, "dur":66, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742627560, "dur":86, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742627856, "dur":80, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1773491742628394, "dur":2326, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/f2/f2af1cbb711ae235d31735bb796cbe2a.ecm" }}
+,{ "pid":12345, "tid":8, "ts":1773491742632718, "dur":2642, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/d8/d81b530e21b0db3e74edc0b393455eb5.vis" }}
+,{ "pid":12345, "tid":8, "ts":1773491742635487, "dur":2186, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/bc/bca1bb017e08aac6df33d3b35b82a551.pos" }}
+,{ "pid":12345, "tid":8, "ts":1773491742639903, "dur":3882, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/6b/6bb2181be6df17d5a1bdddec4d309ed9.caw" }}
+,{ "pid":12345, "tid":8, "ts":1773491742644578, "dur":2818, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/4e/4e4f68afa6a324f2aaa977c7949c0a6a.rsc.sse" }}
+,{ "pid":12345, "tid":8, "ts":1773491742648508, "dur":3397, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/0f/0f24e02e95c2c943facfadb06421f262.iws.sse" }}
+,{ "pid":12345, "tid":8, "ts":1773491742654088, "dur":9571, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/e3/e38d6f18d7d214f2669b34502825f2e6.vis" }}
+,{ "pid":12345, "tid":8, "ts":1773491742666367, "dur":4999, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/83/834b912a6d107834985a94b67f0d5ac3.vis" }}
+,{ "pid":12345, "tid":8, "ts":1773491742673049, "dur":3749, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/5a/5a3c11361e70fe2798bb22f7c6b7bf59.rgb" }}
+,{ "pid":12345, "tid":8, "ts":1773491742676864, "dur":4010, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/0f/0f24e02e95c2c943facfadb06421f262.caw" }}
+,{ "pid":12345, "tid":8, "ts":1773491742680948, "dur":2515510, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1773491742504806, "dur":11122, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1773491742516484, "dur":854, "ph":"X", "name": "File",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\6000.3.10f1\\Editor\\Data\\il2cpp\\build\\deploy\\System.Net.WebHeaderCollection.dll" }}
+,{ "pid":12345, "tid":9, "ts":1773491742517637, "dur":656, "ph":"X", "name": "File",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\6000.3.10f1\\Editor\\Data\\il2cpp\\build\\deploy\\System.Net.Requests.dll" }}
+,{ "pid":12345, "tid":9, "ts":1773491742515930, "dur":2600, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1773491742518531, "dur":967, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1773491742519498, "dur":1577, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1773491742521075, "dur":7923, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1773491742529002, "dur":100, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1773491742529109, "dur":209, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1773491742529325, "dur":158, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1773491742529505, "dur":375, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1773491742529930, "dur":313, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1773491742530248, "dur":121, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
+,{ "pid":12345, "tid":9, "ts":1773491742542245, "dur":6009, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
+,{ "pid":12345, "tid":9, "ts":1773491742548321, "dur":16360, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/sharedassets0.assets" }}
+,{ "pid":12345, "tid":9, "ts":1773491742565235, "dur":4762, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/System.Runtime.dll" }}
+,{ "pid":12345, "tid":9, "ts":1773491742570016, "dur":6155, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/System.Transactions.dll" }}
+,{ "pid":12345, "tid":9, "ts":1773491742576192, "dur":7337, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.Services.Analytics.dll" }}
+,{ "pid":12345, "tid":9, "ts":1773491742583544, "dur":7667, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.UnityConsentModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1773491742591226, "dur":6144, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.GIModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1773491742597385, "dur":6710, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.VehiclesModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1773491742604127, "dur":8834, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.InputForUIModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1773491742612977, "dur":5289, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.Collections.dll" }}
+,{ "pid":12345, "tid":9, "ts":1773491742618307, "dur":302, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1773491742619359, "dur":420, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1773491742620613, "dur":341, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1773491742622292, "dur":375, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1773491742623361, "dur":257, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1773491742624142, "dur":339, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1773491742624913, "dur":5943, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.Purchasing.WinRTCore.dll" }}
+,{ "pid":12345, "tid":9, "ts":1773491742633506, "dur":3722, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/d8/d81b530e21b0db3e74edc0b393455eb5.rgb" }}
+,{ "pid":12345, "tid":9, "ts":1773491742639984, "dur":1941, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/83/834b912a6d107834985a94b67f0d5ac3.iws.sse" }}
+,{ "pid":12345, "tid":9, "ts":1773491742642180, "dur":3142, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/62/626f1630b910dd0c999239d90b5fcf7b.caw" }}
+,{ "pid":12345, "tid":9, "ts":1773491742646693, "dur":3188, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/10/10d50f13d094833c9ccb14cdfc279922.vis" }}
+,{ "pid":12345, "tid":9, "ts":1773491742650280, "dur":3866, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/07/0777a0be598a4f7c4574b9a925956b72.rgb" }}
+,{ "pid":12345, "tid":9, "ts":1773491742656013, "dur":9910, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/d8/d81b530e21b0db3e74edc0b393455eb5.iws.sse" }}
+,{ "pid":12345, "tid":9, "ts":1773491742668515, "dur":4765, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/6b/6bb2181be6df17d5a1bdddec4d309ed9.caw" }}
+,{ "pid":12345, "tid":9, "ts":1773491742673328, "dur":85, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1773491742673624, "dur":3364, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/4e/4e4f68afa6a324f2aaa977c7949c0a6a.ecm" }}
+,{ "pid":12345, "tid":9, "ts":1773491742677992, "dur":3370, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/09/099accd965effeaeef6224b24a6a9e32.rsc.sse" }}
+,{ "pid":12345, "tid":9, "ts":1773491742681397, "dur":2515003, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1773491742504837, "dur":11400, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1773491742516782, "dur":533, "ph":"X", "name": "File",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\6000.3.10f1\\Editor\\Data\\il2cpp\\build\\deploy\\System.Formats.Tar.dll" }}
+,{ "pid":12345, "tid":10, "ts":1773491742517970, "dur":927, "ph":"X", "name": "File",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\6000.3.10f1\\Editor\\Data\\il2cpp\\build\\deploy\\System.Diagnostics.DiagnosticSource.dll" }}
+,{ "pid":12345, "tid":10, "ts":1773491742516240, "dur":2658, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1773491742518898, "dur":1229, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1773491742520128, "dur":921, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1773491742521049, "dur":7402, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1773491742528461, "dur":53, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"WriteText Library/Bee/artifacts/csharpactions/boot.config_tyr4.info" }}
+,{ "pid":12345, "tid":10, "ts":1773491742530629, "dur":797, "ph":"X", "name": "WriteText",  "args": { "detail":"Library/Bee/artifacts/csharpactions/boot.config_tyr4.info" }}
+,{ "pid":12345, "tid":10, "ts":1773491742531433, "dur":78, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\PlayerDataCache\\Win642\\Data\\boot.config" }}
+,{ "pid":12345, "tid":10, "ts":1773491742531783, "dur":639, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.RenderPipelines.Core.Runtime.dll" }}
+,{ "pid":12345, "tid":10, "ts":1773491742532429, "dur":82, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Services.Core.Analytics.dll" }}
+,{ "pid":12345, "tid":10, "ts":1773491742532513, "dur":76, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Services.Core.Configuration.dll" }}
+,{ "pid":12345, "tid":10, "ts":1773491742532592, "dur":51, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Services.Core.dll" }}
+,{ "pid":12345, "tid":10, "ts":1773491742532644, "dur":98, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Services.Core.Environments.dll" }}
+,{ "pid":12345, "tid":10, "ts":1773491742532745, "dur":68, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Services.Core.Internal.dll" }}
+,{ "pid":12345, "tid":10, "ts":1773491742532815, "dur":67, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Services.Core.Networking.dll" }}
+,{ "pid":12345, "tid":10, "ts":1773491742532885, "dur":89, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Services.Core.Scheduler.dll" }}
+,{ "pid":12345, "tid":10, "ts":1773491742532977, "dur":58, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Services.Core.Threading.dll" }}
+,{ "pid":12345, "tid":10, "ts":1773491742533037, "dur":249, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":10, "ts":1773491742533292, "dur":146, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":10, "ts":1773491742533442, "dur":128, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\Unity.UnifiedRayTracing.Runtime.dll" }}
+,{ "pid":12345, "tid":10, "ts":1773491742533572, "dur":96, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\UnityEngine.Advertisements.dll" }}
+,{ "pid":12345, "tid":10, "ts":1773491742533671, "dur":50, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\UnityEngine.Purchasing.AppleMacosStub.dll" }}
+,{ "pid":12345, "tid":10, "ts":1773491742533809, "dur":72, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\UnityEngine.Purchasing.dll" }}
+,{ "pid":12345, "tid":10, "ts":1773491742533978, "dur":146, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\UnityEngine.Purchasing.Stores.dll" }}
+,{ "pid":12345, "tid":10, "ts":1773491742534221, "dur":246, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\Abduhu S. Chauhdury\\Documents\\Unity Projects\\SpaceJam\\Library\\Bee\\PlayerScriptAssemblies\\UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":10, "ts":1773491742535026, "dur":82, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\Playera32be1f5-inputdata.json" }}
+,{ "pid":12345, "tid":10, "ts":1773491742531428, "dur":3733, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"AddBootConfigGUID Library/Bee/artifacts/WinPlayerBuildProgram/boot.config" }}
+,{ "pid":12345, "tid":10, "ts":1773491742535709, "dur":144, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1773491742536082, "dur":170771, "ph":"X", "name": "AddBootConfigGUID",  "args": { "detail":"Library/Bee/artifacts/WinPlayerBuildProgram/boot.config" }}
+,{ "pid":12345, "tid":10, "ts":1773491742719616, "dur":4847, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\boot.config" }}
+,{ "pid":12345, "tid":10, "ts":1773491742719583, "dur":4882, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/boot.config" }}
+,{ "pid":12345, "tid":10, "ts":1773491742724489, "dur":820, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/boot.config" }}
+,{ "pid":12345, "tid":10, "ts":1773491742725316, "dur":2471067, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1773491742504871, "dur":11473, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1773491742516843, "dur":613, "ph":"X", "name": "File",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\6000.3.10f1\\Editor\\Data\\il2cpp\\build\\deploy\\System.ComponentModel.dll" }}
+,{ "pid":12345, "tid":11, "ts":1773491742516349, "dur":1993, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1773491742518342, "dur":2307, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1773491742520649, "dur":7890, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1773491742528542, "dur":53, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1773491742530745, "dur":348, "ph":"X", "name": "WriteText",  "args": { "detail":"Library/Bee/artifacts/WinPlayerBuildProgram/Data/app.info" }}
+,{ "pid":12345, "tid":11, "ts":1773491742531095, "dur":96, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/app.info" }}
+,{ "pid":12345, "tid":11, "ts":1773491742533527, "dur":1178, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/app.info" }}
+,{ "pid":12345, "tid":11, "ts":1773491742534710, "dur":86, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":11, "ts":1773491742542034, "dur":3924, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":11, "ts":1773491742546000, "dur":85, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":11, "ts":1773491742548846, "dur":14857, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":11, "ts":1773491742565995, "dur":4953, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/System.Data.DataSetExtensions.dll" }}
+,{ "pid":12345, "tid":11, "ts":1773491742570988, "dur":114, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1773491742571321, "dur":315, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1773491742571856, "dur":127, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1773491742572220, "dur":119, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1773491742572637, "dur":185, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1773491742572999, "dur":116, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1773491742573375, "dur":4303, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1773491742577694, "dur":6698, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1773491742584430, "dur":7571, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.MarshallingModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1773491742592041, "dur":7742, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":11, "ts":1773491742599798, "dur":6660, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1773491742606470, "dur":8432, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.SubsystemsModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1773491742614915, "dur":5272, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/System.Runtime.CompilerServices.Unsafe.dll" }}
+,{ "pid":12345, "tid":11, "ts":1773491742620189, "dur":51, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/System.Runtime.CompilerServices.Unsafe-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":11, "ts":1773491742620241, "dur":347, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1773491742621529, "dur":804, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1773491742623100, "dur":2546, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.ImageConversionModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1773491742625702, "dur":101, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1773491742625990, "dur":82, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1773491742626326, "dur":114, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1773491742626610, "dur":5790, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1773491742633700, "dur":3608, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/c7/c7668a01bebb413904a76aa6c7c53ef6.ecm" }}
+,{ "pid":12345, "tid":11, "ts":1773491742639962, "dur":1655, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/83/834b912a6d107834985a94b67f0d5ac3.ecm" }}
+,{ "pid":12345, "tid":11, "ts":1773491742642321, "dur":2790, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/62/626f1630b910dd0c999239d90b5fcf7b.iws.sse" }}
+,{ "pid":12345, "tid":11, "ts":1773491742646229, "dur":2967, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/17/17f8c6efa3b3fd760d635812e632d17f.iws.sse" }}
+,{ "pid":12345, "tid":11, "ts":1773491742649244, "dur":2869, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/09/099accd965effeaeef6224b24a6a9e32.iws.sse" }}
+,{ "pid":12345, "tid":11, "ts":1773491742654021, "dur":4612, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/e3/e38d6f18d7d214f2669b34502825f2e6.rgb" }}
+,{ "pid":12345, "tid":11, "ts":1773491742664376, "dur":73, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1773491742659101, "dur":5358, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/c7/c7668a01bebb413904a76aa6c7c53ef6.rgb" }}
+,{ "pid":12345, "tid":11, "ts":1773491742666471, "dur":2466, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/83/834b912a6d107834985a94b67f0d5ac3.ecm" }}
+,{ "pid":12345, "tid":11, "ts":1773491742669425, "dur":2210, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/62/626f1630b910dd0c999239d90b5fcf7b.rsc.sse" }}
+,{ "pid":12345, "tid":11, "ts":1773491742673008, "dur":2718, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/5a/5a3c11361e70fe2798bb22f7c6b7bf59.caw" }}
+,{ "pid":12345, "tid":11, "ts":1773491742675917, "dur":2474, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/10/10d50f13d094833c9ccb14cdfc279922.iws.sse" }}
+,{ "pid":12345, "tid":11, "ts":1773491742679243, "dur":2220, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/07/0777a0be598a4f7c4574b9a925956b72.vis" }}
+,{ "pid":12345, "tid":11, "ts":1773491742681500, "dur":2514895, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1773491742504896, "dur":11509, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1773491742516407, "dur":1145, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1773491742517553, "dur":573, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1773491742518127, "dur":763, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1773491742518890, "dur":1396, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1773491742520287, "dur":261, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1773491742520548, "dur":8030, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1773491742528581, "dur":418, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1773491742529003, "dur":270, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1773491742529276, "dur":124, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1773491742529404, "dur":142, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1773491742529548, "dur":377, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1773491742529927, "dur":376, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1773491742530305, "dur":69, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":12, "ts":1773491742542079, "dur":3927, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":12, "ts":1773491742546069, "dur":95, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/D3D12/D3D12Core.dll" }}
+,{ "pid":12345, "tid":12, "ts":1773491742547226, "dur":5519, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/D3D12/D3D12Core.dll" }}
+,{ "pid":12345, "tid":12, "ts":1773491742552804, "dur":8465, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/globalgamemanagers.assets" }}
+,{ "pid":12345, "tid":12, "ts":1773491742561337, "dur":454, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.Purchasing.AppleCore-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":12, "ts":1773491742561794, "dur":138, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1773491742562143, "dur":151, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.NVIDIAModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":12, "ts":1773491742562296, "dur":113, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1773491742565706, "dur":6081, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/System.EnterpriseServices.dll" }}
+,{ "pid":12345, "tid":12, "ts":1773491742571838, "dur":345, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1773491742572546, "dur":74, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1773491742572753, "dur":55, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.RenderAs2DModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":12, "ts":1773491742572809, "dur":72, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1773491742573123, "dur":86, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1773491742573378, "dur":5321, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1773491742578743, "dur":8057, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1773491742586822, "dur":6365, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.Services.Core.Scheduler.dll" }}
+,{ "pid":12345, "tid":12, "ts":1773491742593208, "dur":7505, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.TLSModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1773491742600727, "dur":7961, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.ProBuilder.dll" }}
+,{ "pid":12345, "tid":12, "ts":1773491742608703, "dur":7383, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.HierarchyModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1773491742616088, "dur":64, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.UmbraModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":12, "ts":1773491742616153, "dur":436, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1773491742617076, "dur":682, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1773491742618444, "dur":394, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1773491742619744, "dur":349, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1773491742620943, "dur":508, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1773491742622683, "dur":2171, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.ClusterRendererModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1773491742624898, "dur":143, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1773491742625631, "dur":6733, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.VectorGraphicsModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1773491742637443, "dur":81, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1773491742633689, "dur":3891, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/c7/c7668a01bebb413904a76aa6c7c53ef6.iws.sse" }}
+,{ "pid":12345, "tid":12, "ts":1773491742639906, "dur":2503, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/6b/6bb2181be6df17d5a1bdddec4d309ed9.rgb" }}
+,{ "pid":12345, "tid":12, "ts":1773491742642967, "dur":2354, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/5a/5a3c11361e70fe2798bb22f7c6b7bf59.vis" }}
+,{ "pid":12345, "tid":12, "ts":1773491742646758, "dur":2685, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/17/17f8c6efa3b3fd760d635812e632d17f.caw" }}
+,{ "pid":12345, "tid":12, "ts":1773491742649489, "dur":3365, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/09/099accd965effeaeef6224b24a6a9e32.caw" }}
+,{ "pid":12345, "tid":12, "ts":1773491742654104, "dur":5523, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/e3/e38d6f18d7d214f2669b34502825f2e6.ecm" }}
+,{ "pid":12345, "tid":12, "ts":1773491742659690, "dur":5435, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/c7/c7668a01bebb413904a76aa6c7c53ef6.caw" }}
+,{ "pid":12345, "tid":12, "ts":1773491742667508, "dur":2976, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/83/834b912a6d107834985a94b67f0d5ac3.caw" }}
+,{ "pid":12345, "tid":12, "ts":1773491742670543, "dur":2907, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/62/626f1630b910dd0c999239d90b5fcf7b.ecm" }}
+,{ "pid":12345, "tid":12, "ts":1773491742673641, "dur":2872, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/4e/4e4f68afa6a324f2aaa977c7949c0a6a.caw" }}
+,{ "pid":12345, "tid":12, "ts":1773491742676645, "dur":3608, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/0f/0f24e02e95c2c943facfadb06421f262.iws.sse" }}
+,{ "pid":12345, "tid":12, "ts":1773491742680291, "dur":2516070, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1773491742504920, "dur":11515, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1773491742516438, "dur":1160, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1773491742517599, "dur":1585, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1773491742519185, "dur":1021, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1773491742520206, "dur":892, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1773491742521098, "dur":7422, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1773491742528529, "dur":74, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1773491742528608, "dur":132, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1773491742528890, "dur":107, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1773491742529055, "dur":79, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1773491742529137, "dur":58, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1773491742529198, "dur":117, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1773491742529318, "dur":161, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1773491742529492, "dur":57, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1773491742529553, "dur":173, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1773491742529730, "dur":232, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1773491742530006, "dur":62, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/UnityPlayer.dll" }}
+,{ "pid":12345, "tid":13, "ts":1773491742531165, "dur":16180, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/UnityPlayer.dll" }}
+,{ "pid":12345, "tid":13, "ts":1773491742547418, "dur":19358, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/sharedassets0.assets.resS" }}
+,{ "pid":12345, "tid":13, "ts":1773491742566834, "dur":5995, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/System.Net.Http.dll" }}
+,{ "pid":12345, "tid":13, "ts":1773491742572873, "dur":101, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1773491742573125, "dur":4618, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.RenderPipelines.Core.Runtime.Shared.dll" }}
+,{ "pid":12345, "tid":13, "ts":1773491742577759, "dur":7560, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.JSONSerializeModule.dll" }}
+,{ "pid":12345, "tid":13, "ts":1773491742585338, "dur":7117, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.Purchasing.Stores.dll" }}
+,{ "pid":12345, "tid":13, "ts":1773491742592471, "dur":7267, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":13, "ts":1773491742599759, "dur":5690, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.ClothModule.dll" }}
+,{ "pid":12345, "tid":13, "ts":1773491742605465, "dur":7387, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.PropertiesModule.dll" }}
+,{ "pid":12345, "tid":13, "ts":1773491742612872, "dur":4967, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":13, "ts":1773491742617877, "dur":263, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1773491742618729, "dur":3086, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.VirtualTexturingModule.dll" }}
+,{ "pid":12345, "tid":13, "ts":1773491742621817, "dur":56, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.CrashReportingModule-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":13, "ts":1773491742621874, "dur":703, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1773491742623283, "dur":215, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1773491742623952, "dur":287, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1773491742624776, "dur":196, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1773491742625257, "dur":6208, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.ParticleSystemModule.dll" }}
+,{ "pid":12345, "tid":13, "ts":1773491742633308, "dur":3186, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/d8/d81b530e21b0db3e74edc0b393455eb5.ecm" }}
+,{ "pid":12345, "tid":13, "ts":1773491742637894, "dur":2783, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/a8/a86a506120f8eaf04b3ac3cca7eb0767.caw" }}
+,{ "pid":12345, "tid":13, "ts":1773491742641282, "dur":2654, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/62/626f1630b910dd0c999239d90b5fcf7b.rsc.sse" }}
+,{ "pid":12345, "tid":13, "ts":1773491742644853, "dur":2093, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/4e/4e4f68afa6a324f2aaa977c7949c0a6a.rgb" }}
+,{ "pid":12345, "tid":13, "ts":1773491742647504, "dur":2861, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/0f/0f24e02e95c2c943facfadb06421f262.rsc.sse" }}
+,{ "pid":12345, "tid":13, "ts":1773491742652579, "dur":5088, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/f2/f2af1cbb711ae235d31735bb796cbe2a.vis" }}
+,{ "pid":12345, "tid":13, "ts":1773491742658435, "dur":4271, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/c7/c7668a01bebb413904a76aa6c7c53ef6.vis" }}
+,{ "pid":12345, "tid":13, "ts":1773491742662770, "dur":5276, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/a8/a86a506120f8eaf04b3ac3cca7eb0767.ecm" }}
+,{ "pid":12345, "tid":13, "ts":1773491742668951, "dur":2491, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/64/640eb1c476b3fb34434188973ef737b2.iws.sse" }}
+,{ "pid":12345, "tid":13, "ts":1773491742672947, "dur":2997, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/5a/5a3c11361e70fe2798bb22f7c6b7bf59.iws.sse" }}
+,{ "pid":12345, "tid":13, "ts":1773491742676002, "dur":2031, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/10/10d50f13d094833c9ccb14cdfc279922.ecm" }}
+,{ "pid":12345, "tid":13, "ts":1773491742678106, "dur":2784, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/09/099accd965effeaeef6224b24a6a9e32.iws.sse" }}
+,{ "pid":12345, "tid":13, "ts":1773491742680934, "dur":2515452, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1773491742504944, "dur":11566, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1773491742516513, "dur":524, "ph":"X", "name": "File",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\6000.3.10f1\\Editor\\Data\\il2cpp\\build\\deploy\\Bee.VisualStudioSolution.dll" }}
+,{ "pid":12345, "tid":14, "ts":1773491742517247, "dur":886, "ph":"X", "name": "File",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\6000.3.10f1\\Editor\\Data\\il2cpp\\build\\deploy\\Bee.Tools.dll" }}
+,{ "pid":12345, "tid":14, "ts":1773491742516513, "dur":3804, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1773491742520318, "dur":8217, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1773491742528542, "dur":136, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1773491742528688, "dur":172, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1773491742528865, "dur":88, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1773491742528957, "dur":53, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1773491742529012, "dur":52, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1773491742529072, "dur":110, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1773491742529185, "dur":174, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1773491742529365, "dur":177, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1773491742529545, "dur":199, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1773491742529791, "dur":56, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1773491742529899, "dur":522, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1773491742530453, "dur":111, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":14, "ts":1773491742541969, "dur":4067, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":14, "ts":1773491742546107, "dur":170, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\com.unity.services.core\\UnityServicesProjectConfiguration.json" }}
+,{ "pid":12345, "tid":14, "ts":1773491742546077, "dur":201, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/StreamingAssets/UnityServicesProjectConfiguration.json" }}
+,{ "pid":12345, "tid":14, "ts":1773491742548150, "dur":2730, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/StreamingAssets/UnityServicesProjectConfiguration.json" }}
+,{ "pid":12345, "tid":14, "ts":1773491742550926, "dur":13361, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/globalgamemanagers.assets.resS" }}
+,{ "pid":12345, "tid":14, "ts":1773491742565207, "dur":3612, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/System.Configuration.dll" }}
+,{ "pid":12345, "tid":14, "ts":1773491742568834, "dur":6130, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/System.Memory.dll" }}
+,{ "pid":12345, "tid":14, "ts":1773491742574977, "dur":71, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1773491742575055, "dur":6460, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Mono.Security.dll" }}
+,{ "pid":12345, "tid":14, "ts":1773491742581540, "dur":8291, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.Services.Core.Networking.dll" }}
+,{ "pid":12345, "tid":14, "ts":1773491742589879, "dur":6528, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1773491742596442, "dur":5739, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.Advertisements.dll" }}
+,{ "pid":12345, "tid":14, "ts":1773491742602202, "dur":7566, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.Purchasing.dll" }}
+,{ "pid":12345, "tid":14, "ts":1773491742609784, "dur":6245, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1773491742616045, "dur":4385, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.RenderPipelines.Core.ShaderLibrary.dll" }}
+,{ "pid":12345, "tid":14, "ts":1773491742620470, "dur":356, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1773491742621920, "dur":603, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1773491742623252, "dur":106, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/Unity.AI.Navigation-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":14, "ts":1773491742623359, "dur":205, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1773491742624124, "dur":3236, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll" }}
+,{ "pid":12345, "tid":14, "ts":1773491742627403, "dur":76, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1773491742627670, "dur":5134, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":14, "ts":1773491742633691, "dur":3051, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/c7/c7668a01bebb413904a76aa6c7c53ef6.caw" }}
+,{ "pid":12345, "tid":14, "ts":1773491742638243, "dur":1977, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/83/834b912a6d107834985a94b67f0d5ac3.rgb" }}
+,{ "pid":12345, "tid":14, "ts":1773491742641216, "dur":3585, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/64/640eb1c476b3fb34434188973ef737b2.rgb" }}
+,{ "pid":12345, "tid":14, "ts":1773491742645644, "dur":2146, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/17/17f8c6efa3b3fd760d635812e632d17f.rgb" }}
+,{ "pid":12345, "tid":14, "ts":1773491742648481, "dur":1462, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/09/099accd965effeaeef6224b24a6a9e32.vis" }}
+,{ "pid":12345, "tid":14, "ts":1773491742650130, "dur":3527, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/07/0777a0be598a4f7c4574b9a925956b72.iws.sse" }}
+,{ "pid":12345, "tid":14, "ts":1773491742655228, "dur":4340, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/d8/d81b530e21b0db3e74edc0b393455eb5.rgb" }}
+,{ "pid":12345, "tid":14, "ts":1773491742659659, "dur":6018, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/c7/c7668a01bebb413904a76aa6c7c53ef6.ecm" }}
+,{ "pid":12345, "tid":14, "ts":1773491742668087, "dur":3742, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/6b/6bb2181be6df17d5a1bdddec4d309ed9.iws.sse" }}
+,{ "pid":12345, "tid":14, "ts":1773491742672929, "dur":1730, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/4e/4e4f68afa6a324f2aaa977c7949c0a6a.vis" }}
+,{ "pid":12345, "tid":14, "ts":1773491742675188, "dur":1668, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/10/10d50f13d094833c9ccb14cdfc279922.vis" }}
+,{ "pid":12345, "tid":14, "ts":1773491742677721, "dur":2757, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/09/099accd965effeaeef6224b24a6a9e32.vis" }}
+,{ "pid":12345, "tid":14, "ts":1773491742680523, "dur":2515867, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1773491742504966, "dur":11640, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1773491742516612, "dur":2961, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1773491742519574, "dur":1593, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1773491742521168, "dur":7775, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1773491742528953, "dur":192, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1773491742529152, "dur":214, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1773491742529369, "dur":208, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1773491742529621, "dur":101, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1773491742529729, "dur":93, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1773491742529827, "dur":244, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1773491742530076, "dur":62, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":15, "ts":1773491742540634, "dur":3302, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":15, "ts":1773491742543990, "dur":70, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":15, "ts":1773491742544112, "dur":6578, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":15, "ts":1773491742550889, "dur":10075, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/level0" }}
+,{ "pid":12345, "tid":15, "ts":1773491742565066, "dur":1563, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.PhysicsBackendPhysXModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1773491742573483, "dur":63, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1773491742566645, "dur":6909, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/System.Numerics.dll" }}
+,{ "pid":12345, "tid":15, "ts":1773491742573572, "dur":6060, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1773491742579651, "dur":7538, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.TerrainModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1773491742587207, "dur":5597, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.IdentifiersModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1773491742592836, "dur":7493, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.dll" }}
+,{ "pid":12345, "tid":15, "ts":1773491742600343, "dur":6399, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.ProBuilder.KdTree.dll" }}
+,{ "pid":12345, "tid":15, "ts":1773491742606756, "dur":8041, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.Physics2DModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1773491742614814, "dur":4758, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Purchasing.Common.dll" }}
+,{ "pid":12345, "tid":15, "ts":1773491742619613, "dur":388, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1773491742620913, "dur":512, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1773491742622679, "dur":1771, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.Services.Core.Configuration.dll" }}
+,{ "pid":12345, "tid":15, "ts":1773491742624487, "dur":208, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1773491742625067, "dur":5267, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.UnityAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1773491742632665, "dur":3104, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/e3/e38d6f18d7d214f2669b34502825f2e6.rsc.sse" }}
+,{ "pid":12345, "tid":15, "ts":1773491742637084, "dur":2641, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/a8/a86a506120f8eaf04b3ac3cca7eb0767.rsc.sse" }}
+,{ "pid":12345, "tid":15, "ts":1773491742640529, "dur":2689, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/64/640eb1c476b3fb34434188973ef737b2.rsc.sse" }}
+,{ "pid":12345, "tid":15, "ts":1773491742643286, "dur":2654, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/5a/5a3c11361e70fe2798bb22f7c6b7bf59.ecm" }}
+,{ "pid":12345, "tid":15, "ts":1773491742647061, "dur":2977, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/10/10d50f13d094833c9ccb14cdfc279922.iws.sse" }}
+,{ "pid":12345, "tid":15, "ts":1773491742650174, "dur":3481, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/07/0777a0be598a4f7c4574b9a925956b72.ecm" }}
+,{ "pid":12345, "tid":15, "ts":1773491742655245, "dur":5357, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/d8/d81b530e21b0db3e74edc0b393455eb5.rsc.sse" }}
+,{ "pid":12345, "tid":15, "ts":1773491742661090, "dur":1697, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/bc/bca1bb017e08aac6df33d3b35b82a551.pos" }}
+,{ "pid":12345, "tid":15, "ts":1773491742662846, "dur":5111, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/a8/a86a506120f8eaf04b3ac3cca7eb0767.caw" }}
+,{ "pid":12345, "tid":15, "ts":1773491742668909, "dur":2719, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/64/640eb1c476b3fb34434188973ef737b2.rgb" }}
+,{ "pid":12345, "tid":15, "ts":1773491742673040, "dur":2916, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/5a/5a3c11361e70fe2798bb22f7c6b7bf59.ecm" }}
+,{ "pid":12345, "tid":15, "ts":1773491742676013, "dur":3041, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/10/10d50f13d094833c9ccb14cdfc279922.caw" }}
+,{ "pid":12345, "tid":15, "ts":1773491742679580, "dur":2523, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/07/0777a0be598a4f7c4574b9a925956b72.rsc.sse" }}
+,{ "pid":12345, "tid":15, "ts":1773491742682148, "dur":2514317, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1773491742504993, "dur":11649, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1773491742516790, "dur":507, "ph":"X", "name": "File",  "args": { "detail":"..\\..\\..\\..\\..\\Program Files\\Unity\\Hub\\Editor\\6000.3.10f1\\Editor\\Data\\Tools\\BuildPipeline\\Unity.Api.Attributes.dll" }}
+,{ "pid":12345, "tid":16, "ts":1773491742516645, "dur":1932, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1773491742518577, "dur":1942, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1773491742520519, "dur":8080, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1773491742528602, "dur":86, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1773491742528695, "dur":74, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1773491742528780, "dur":62, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1773491742528845, "dur":60, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1773491742528908, "dur":186, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1773491742529097, "dur":205, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1773491742529305, "dur":171, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1773491742529520, "dur":229, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1773491742529754, "dur":83, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1773491742529884, "dur":273, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"WriteText Library/Bee/artifacts/csharpactions/Unity.ProBuilder.KdTree-FeaturesChecked.txt_wy30.info" }}
+,{ "pid":12345, "tid":16, "ts":1773491742530159, "dur":79, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":16, "ts":1773491742543377, "dur":5055, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":16, "ts":1773491742548517, "dur":12001, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/resources.assets" }}
+,{ "pid":12345, "tid":16, "ts":1773491742560568, "dur":60, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.Purchasing.AppleMacosStub.dll" }}
+,{ "pid":12345, "tid":16, "ts":1773491742565266, "dur":4096, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.Purchasing.AppleMacosStub.dll" }}
+,{ "pid":12345, "tid":16, "ts":1773491742569376, "dur":5352, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/System.IO.Compression.dll" }}
+,{ "pid":12345, "tid":16, "ts":1773491742574732, "dur":57, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/Unity.RenderPipelines.Core.ShaderLibrary-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":16, "ts":1773491742574799, "dur":215, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1773491742575267, "dur":75, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1773491742575645, "dur":76, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1773491742576209, "dur":108, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1773491742576554, "dur":6660, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.HierarchyCoreModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1773491742583234, "dur":6590, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.Services.Core.Components.dll" }}
+,{ "pid":12345, "tid":16, "ts":1773491742589888, "dur":6600, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.ProBuilder.Stl.dll" }}
+,{ "pid":12345, "tid":16, "ts":1773491742596501, "dur":6284, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.DSPGraphModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1773491742602801, "dur":8631, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.WindModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1773491742611490, "dur":6057, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.StreamingModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1773491742617590, "dur":442, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1773491742622153, "dur":59, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1773491742618624, "dur":3599, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Newtonsoft.Json.dll" }}
+,{ "pid":12345, "tid":16, "ts":1773491742622268, "dur":389, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1773491742623407, "dur":203, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1773491742624121, "dur":92, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/UnityEngine.Purchasing.Stores-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":16, "ts":1773491742624214, "dur":321, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1773491742625021, "dur":5494, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.TerrainPhysicsModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1773491742632669, "dur":2976, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/e3/e38d6f18d7d214f2669b34502825f2e6.ecm" }}
+,{ "pid":12345, "tid":16, "ts":1773491742637174, "dur":3086, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/a8/a86a506120f8eaf04b3ac3cca7eb0767.vis" }}
+,{ "pid":12345, "tid":16, "ts":1773491742641246, "dur":3473, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/64/640eb1c476b3fb34434188973ef737b2.iws.sse" }}
+,{ "pid":12345, "tid":16, "ts":1773491742646107, "dur":2843, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/17/17f8c6efa3b3fd760d635812e632d17f.rsc.sse" }}
+,{ "pid":12345, "tid":16, "ts":1773491742649222, "dur":3847, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/09/099accd965effeaeef6224b24a6a9e32.rsc.sse" }}
+,{ "pid":12345, "tid":16, "ts":1773491742654519, "dur":9136, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/e3/e38d6f18d7d214f2669b34502825f2e6.caw" }}
+,{ "pid":12345, "tid":16, "ts":1773491742666318, "dur":3952, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/83/834b912a6d107834985a94b67f0d5ac3.rsc.sse" }}
+,{ "pid":12345, "tid":16, "ts":1773491742670436, "dur":2135, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/62/626f1630b910dd0c999239d90b5fcf7b.iws.sse" }}
+,{ "pid":12345, "tid":16, "ts":1773491742673513, "dur":2792, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/4e/4e4f68afa6a324f2aaa977c7949c0a6a.iws.sse" }}
+,{ "pid":12345, "tid":16, "ts":1773491742676632, "dur":3222, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/0f/0f24e02e95c2c943facfadb06421f262.rgb" }}
+,{ "pid":12345, "tid":16, "ts":1773491742679916, "dur":2195, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/07/0777a0be598a4f7c4574b9a925956b72.ecm" }}
+,{ "pid":12345, "tid":16, "ts":1773491742682153, "dur":2514237, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1773491742505024, "dur":11768, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1773491742516796, "dur":1196, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1773491742517993, "dur":2492, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1773491742520485, "dur":8271, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1773491742528850, "dur":64, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1773491742529047, "dur":66, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1773491742529116, "dur":63, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1773491742529183, "dur":116, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1773491742529303, "dur":169, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1773491742529487, "dur":87, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1773491742529620, "dur":354, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1773491742530014, "dur":261, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":17, "ts":1773491742531191, "dur":3643, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":17, "ts":1773491742534946, "dur":71, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":17, "ts":1773491742542106, "dur":4611, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":17, "ts":1773491742546764, "dur":19066, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/sharedassets1.assets.resS" }}
+,{ "pid":12345, "tid":17, "ts":1773491742566228, "dur":5973, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/System.Core.dll" }}
+,{ "pid":12345, "tid":17, "ts":1773491742572245, "dur":113, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1773491742572597, "dur":72, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1773491742572871, "dur":80, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1773491742573148, "dur":5539, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.Services.Core.Environments.Internal.dll" }}
+,{ "pid":12345, "tid":17, "ts":1773491742578738, "dur":6851, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.ShaderRuntimeModule.dll" }}
+,{ "pid":12345, "tid":17, "ts":1773491742585624, "dur":7125, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
+,{ "pid":12345, "tid":17, "ts":1773491742592762, "dur":8048, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.Burst.dll" }}
+,{ "pid":12345, "tid":17, "ts":1773491742600822, "dur":7508, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.Burst.Unsafe.dll" }}
+,{ "pid":12345, "tid":17, "ts":1773491742608345, "dur":7488, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":17, "ts":1773491742615849, "dur":4482, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.ShaderVariantAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":17, "ts":1773491742620375, "dur":326, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1773491742621684, "dur":755, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1773491742623279, "dur":237, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1773491742624009, "dur":294, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":17, "ts":1773491742624934, "dur":5722, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.Services.Core.Registration.dll" }}
+,{ "pid":12345, "tid":17, "ts":1773491742632677, "dur":3752, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/e3/e38d6f18d7d214f2669b34502825f2e6.caw" }}
+,{ "pid":12345, "tid":17, "ts":1773491742637518, "dur":2175, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/83/834b912a6d107834985a94b67f0d5ac3.vis" }}
+,{ "pid":12345, "tid":17, "ts":1773491742640546, "dur":2474, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/64/640eb1c476b3fb34434188973ef737b2.vis" }}
+,{ "pid":12345, "tid":17, "ts":1773491742643175, "dur":2355, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/5a/5a3c11361e70fe2798bb22f7c6b7bf59.iws.sse" }}
+,{ "pid":12345, "tid":17, "ts":1773491742646700, "dur":2698, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/10/10d50f13d094833c9ccb14cdfc279922.rsc.sse" }}
+,{ "pid":12345, "tid":17, "ts":1773491742649453, "dur":2706, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/09/099accd965effeaeef6224b24a6a9e32.ecm" }}
+,{ "pid":12345, "tid":17, "ts":1773491742653970, "dur":3978, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/e3/e38d6f18d7d214f2669b34502825f2e6.iws.sse" }}
+,{ "pid":12345, "tid":17, "ts":1773491742658896, "dur":5553, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/c7/c7668a01bebb413904a76aa6c7c53ef6.rsc.sse" }}
+,{ "pid":12345, "tid":17, "ts":1773491742666451, "dur":2480, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/83/834b912a6d107834985a94b67f0d5ac3.iws.sse" }}
+,{ "pid":12345, "tid":17, "ts":1773491742669294, "dur":1822, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/62/626f1630b910dd0c999239d90b5fcf7b.vis" }}
+,{ "pid":12345, "tid":17, "ts":1773491742671174, "dur":2320, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/62/626f1630b910dd0c999239d90b5fcf7b.caw" }}
+,{ "pid":12345, "tid":17, "ts":1773491742674075, "dur":2501, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/17/17f8c6efa3b3fd760d635812e632d17f.vis" }}
+,{ "pid":12345, "tid":17, "ts":1773491742676817, "dur":3970, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/0f/0f24e02e95c2c943facfadb06421f262.ecm" }}
+,{ "pid":12345, "tid":17, "ts":1773491742680829, "dur":2515531, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1773491742505039, "dur":11875, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1773491742516917, "dur":533, "ph":"X", "name": "File",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\6000.3.10f1\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.Web.Mobile.dll" }}
+,{ "pid":12345, "tid":18, "ts":1773491742516917, "dur":2227, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1773491742519961, "dur":540, "ph":"X", "name": "File",  "args": { "detail":"Library\\PlayerDataCache\\Win642\\Data\\GI\\level1\\d8\\d81b530e21b0db3e74edc0b393455eb5.iws.sse" }}
+,{ "pid":12345, "tid":18, "ts":1773491742519144, "dur":1927, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1773491742521072, "dur":8025, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1773491742529099, "dur":54, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1773491742529156, "dur":53, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1773491742529211, "dur":170, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1773491742529384, "dur":167, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1773491742529554, "dur":155, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1773491742529852, "dur":215, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1773491742530068, "dur":71, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":18, "ts":1773491742537893, "dur":3414, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":18, "ts":1773491742541338, "dur":108, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":18, "ts":1773491742545056, "dur":3396, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":18, "ts":1773491742548500, "dur":17498, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/resources.assets.resS" }}
+,{ "pid":12345, "tid":18, "ts":1773491742566064, "dur":6186, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/System.Data.dll" }}
+,{ "pid":12345, "tid":18, "ts":1773491742572265, "dur":5335, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/netstandard.dll" }}
+,{ "pid":12345, "tid":18, "ts":1773491742577623, "dur":6640, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.Multiplayer.Center.Common.dll" }}
+,{ "pid":12345, "tid":18, "ts":1773491742584279, "dur":6743, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.Services.Core.Analytics.dll" }}
+,{ "pid":12345, "tid":18, "ts":1773491742598342, "dur":71, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1773491742591038, "dur":7404, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":18, "ts":1773491742598668, "dur":7023, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.AI.Navigation.dll" }}
+,{ "pid":12345, "tid":18, "ts":1773491742605710, "dur":7344, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.GameCenterModule.dll" }}
+,{ "pid":12345, "tid":18, "ts":1773491742613088, "dur":5501, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.Purchasing.SecurityCore.dll" }}
+,{ "pid":12345, "tid":18, "ts":1773491742618632, "dur":229, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1773491742619535, "dur":461, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1773491742620847, "dur":429, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1773491742622673, "dur":2152, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.InternalAPIEngineBridge.004.dll" }}
+,{ "pid":12345, "tid":18, "ts":1773491742624869, "dur":162, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":18, "ts":1773491742625345, "dur":6480, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.Purchasing.WinRTStub.dll" }}
+,{ "pid":12345, "tid":18, "ts":1773491742633342, "dur":2660, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/c7/c7668a01bebb413904a76aa6c7c53ef6.vis" }}
+,{ "pid":12345, "tid":18, "ts":1773491742637838, "dur":2761, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/a8/a86a506120f8eaf04b3ac3cca7eb0767.iws.sse" }}
+,{ "pid":12345, "tid":18, "ts":1773491742640820, "dur":3196, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/64/640eb1c476b3fb34434188973ef737b2.caw" }}
+,{ "pid":12345, "tid":18, "ts":1773491742644875, "dur":2410, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/4e/4e4f68afa6a324f2aaa977c7949c0a6a.iws.sse" }}
+,{ "pid":12345, "tid":18, "ts":1773491742647952, "dur":2988, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/0f/0f24e02e95c2c943facfadb06421f262.rgb" }}
+,{ "pid":12345, "tid":18, "ts":1773491742653719, "dur":7223, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/f2/f2af1cbb711ae235d31735bb796cbe2a.iws.sse" }}
+,{ "pid":12345, "tid":18, "ts":1773491742661407, "dur":5831, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/a8/a86a506120f8eaf04b3ac3cca7eb0767.vis" }}
+,{ "pid":12345, "tid":18, "ts":1773491742668702, "dur":2568, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/64/640eb1c476b3fb34434188973ef737b2.vis" }}
+,{ "pid":12345, "tid":18, "ts":1773491742672968, "dur":2577, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/5a/5a3c11361e70fe2798bb22f7c6b7bf59.rsc.sse" }}
+,{ "pid":12345, "tid":18, "ts":1773491742675914, "dur":2375, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/10/10d50f13d094833c9ccb14cdfc279922.rgb" }}
+,{ "pid":12345, "tid":18, "ts":1773491742678418, "dur":2800, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/09/099accd965effeaeef6224b24a6a9e32.caw" }}
+,{ "pid":12345, "tid":18, "ts":1773491742681260, "dur":2515182, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1773491742505053, "dur":12038, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1773491742517399, "dur":634, "ph":"X", "name": "File",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\6000.3.10f1\\Editor\\Data\\MonoBleedingEdge\\lib\\mono\\unityjit-win32\\System.IdentityModel.Selectors.dll" }}
+,{ "pid":12345, "tid":19, "ts":1773491742517093, "dur":1572, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1773491742518665, "dur":1581, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1773491742520246, "dur":862, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1773491742521108, "dur":7349, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1773491742528478, "dur":279, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1773491742528767, "dur":73, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1773491742528843, "dur":76, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1773491742529020, "dur":73, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"WriteText Library/Bee/artifacts/csharpactions/UnityEngine.SpriteShapeModule-FeaturesChecked.txt_fn2f.info" }}
+,{ "pid":12345, "tid":19, "ts":1773491742529095, "dur":228, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1773491742529328, "dur":243, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1773491742529571, "dur":57, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"WriteText Library/Bee/artifacts/csharpactions/UnityEngine.GridModule-FeaturesChecked.txt_p67v.info" }}
+,{ "pid":12345, "tid":19, "ts":1773491742529630, "dur":156, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1773491742529789, "dur":79, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1773491742529929, "dur":55, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1773491742529986, "dur":201, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1773491742530188, "dur":61, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":19, "ts":1773491742542165, "dur":4023, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":19, "ts":1773491742546503, "dur":23582, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/sharedassets2.resource" }}
+,{ "pid":12345, "tid":19, "ts":1773491742570129, "dur":5153, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/System.IO.Hashing.dll" }}
+,{ "pid":12345, "tid":19, "ts":1773491742575327, "dur":107, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1773491742575620, "dur":73, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1773491742575838, "dur":50, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"ExtractUsedFeatures Library/Bee/artifacts/WinPlayerBuildProgram/Features/Unity.TextMeshPro-FeaturesChecked.txt" }}
+,{ "pid":12345, "tid":19, "ts":1773491742575889, "dur":76, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1773491742576130, "dur":71, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1773491742576336, "dur":6419, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.UnifiedRayTracing.Runtime.dll" }}
+,{ "pid":12345, "tid":19, "ts":1773491742582847, "dur":7837, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.ClusterInputModule.dll" }}
+,{ "pid":12345, "tid":19, "ts":1773491742590702, "dur":7750, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.XRModule.dll" }}
+,{ "pid":12345, "tid":19, "ts":1773491742598492, "dur":6767, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Unity.Services.Core.dll" }}
+,{ "pid":12345, "tid":19, "ts":1773491742605274, "dur":6870, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
+,{ "pid":12345, "tid":19, "ts":1773491742612164, "dur":4881, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.HotReloadModule.dll" }}
+,{ "pid":12345, "tid":19, "ts":1773491742617088, "dur":572, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1773491742618357, "dur":325, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1773491742619316, "dur":399, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1773491742620587, "dur":402, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1773491742622359, "dur":398, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1773491742623438, "dur":193, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1773491742624195, "dur":3780, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/Cinemachine.dll" }}
+,{ "pid":12345, "tid":19, "ts":1773491742628018, "dur":93, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":19, "ts":1773491742628408, "dur":2322, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/f2/f2af1cbb711ae235d31735bb796cbe2a.caw" }}
+,{ "pid":12345, "tid":19, "ts":1773491742632982, "dur":3394, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/d8/d81b530e21b0db3e74edc0b393455eb5.rsc.sse" }}
+,{ "pid":12345, "tid":19, "ts":1773491742637908, "dur":2759, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/a8/a86a506120f8eaf04b3ac3cca7eb0767.ecm" }}
+,{ "pid":12345, "tid":19, "ts":1773491742641190, "dur":1742, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/62/626f1630b910dd0c999239d90b5fcf7b.vis" }}
+,{ "pid":12345, "tid":19, "ts":1773491742643159, "dur":2465, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/5a/5a3c11361e70fe2798bb22f7c6b7bf59.rgb" }}
+,{ "pid":12345, "tid":19, "ts":1773491742646788, "dur":2651, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/10/10d50f13d094833c9ccb14cdfc279922.rgb" }}
+,{ "pid":12345, "tid":19, "ts":1773491742649964, "dur":3660, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/07/0777a0be598a4f7c4574b9a925956b72.vis" }}
+,{ "pid":12345, "tid":19, "ts":1773491742655195, "dur":4473, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/d8/d81b530e21b0db3e74edc0b393455eb5.vis" }}
+,{ "pid":12345, "tid":19, "ts":1773491742660140, "dur":1892, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/bc/bca1bb017e08aac6df33d3b35b82a551.rpc.sse" }}
+,{ "pid":12345, "tid":19, "ts":1773491742662087, "dur":5185, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/a8/a86a506120f8eaf04b3ac3cca7eb0767.iws.sse" }}
+,{ "pid":12345, "tid":19, "ts":1773491742668979, "dur":3312, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/64/640eb1c476b3fb34434188973ef737b2.rsc.sse" }}
+,{ "pid":12345, "tid":19, "ts":1773491742673390, "dur":1532, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/4e/4e4f68afa6a324f2aaa977c7949c0a6a.rgb" }}
+,{ "pid":12345, "tid":19, "ts":1773491742675268, "dur":2594, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/10/10d50f13d094833c9ccb14cdfc279922.rsc.sse" }}
+,{ "pid":12345, "tid":19, "ts":1773491742678028, "dur":2911, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/09/099accd965effeaeef6224b24a6a9e32.rgb" }}
+,{ "pid":12345, "tid":19, "ts":1773491742680975, "dur":2515406, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1773491742505072, "dur":12052, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1773491742517124, "dur":1346, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1773491742518470, "dur":1942, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1773491742520412, "dur":8144, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1773491742528561, "dur":101, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1773491742528817, "dur":95, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1773491742528915, "dur":149, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1773491742529190, "dur":201, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1773491742529397, "dur":172, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1773491742529569, "dur":56, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"WriteText Library/Bee/artifacts/csharpactions/UnityEngine.DirectorModule-FeaturesChecked.txt_rfay.info" }}
+,{ "pid":12345, "tid":20, "ts":1773491742529627, "dur":590, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1773491742530219, "dur":228, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/4.0/settings.map" }}
+,{ "pid":12345, "tid":20, "ts":1773491742542253, "dur":3979, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/MonoBleedingEdge/etc/mono/4.0/settings.map" }}
+,{ "pid":12345, "tid":20, "ts":1773491742546485, "dur":3329, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/sharedassets2.assets" }}
+,{ "pid":12345, "tid":20, "ts":1773491742549908, "dur":5750, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/level1" }}
+,{ "pid":12345, "tid":20, "ts":1773491742566084, "dur":1980, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/f2/f2af1cbb711ae235d31735bb796cbe2a.rgb" }}
+,{ "pid":12345, "tid":20, "ts":1773491742568119, "dur":5546, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/System.Security.dll" }}
+,{ "pid":12345, "tid":20, "ts":1773491742573679, "dur":5943, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll" }}
+,{ "pid":12345, "tid":20, "ts":1773491742579638, "dur":7544, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.TilemapModule.dll" }}
+,{ "pid":12345, "tid":20, "ts":1773491742587283, "dur":7290, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":20, "ts":1773491742594594, "dur":5728, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.VFXModule.dll" }}
+,{ "pid":12345, "tid":20, "ts":1773491742600339, "dur":7719, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":20, "ts":1773491742608192, "dur":7086, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.UnityCurlModule.dll" }}
+,{ "pid":12345, "tid":20, "ts":1773491742615321, "dur":64, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1773491742615548, "dur":673, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1773491742616960, "dur":680, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1773491742618275, "dur":290, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1773491742619233, "dur":207, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1773491742620422, "dur":281, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1773491742621716, "dur":726, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1773491742623182, "dur":279, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1773491742623943, "dur":285, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1773491742624755, "dur":185, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":20, "ts":1773491742625134, "dur":5300, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/Managed/UnityEngine.Purchasing.AppleStub.dll" }}
+,{ "pid":12345, "tid":20, "ts":1773491742632681, "dur":3102, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/e3/e38d6f18d7d214f2669b34502825f2e6.rgb" }}
+,{ "pid":12345, "tid":20, "ts":1773491742637223, "dur":3070, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/a8/a86a506120f8eaf04b3ac3cca7eb0767.rgb" }}
+,{ "pid":12345, "tid":20, "ts":1773491742641207, "dur":3029, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/64/640eb1c476b3fb34434188973ef737b2.ecm" }}
+,{ "pid":12345, "tid":20, "ts":1773491742645453, "dur":1972, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/4e/4e4f68afa6a324f2aaa977c7949c0a6a.caw" }}
+,{ "pid":12345, "tid":20, "ts":1773491742648522, "dur":2704, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level1/0f/0f24e02e95c2c943facfadb06421f262.ecm" }}
+,{ "pid":12345, "tid":20, "ts":1773491742653725, "dur":5848, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/f2/f2af1cbb711ae235d31735bb796cbe2a.caw" }}
+,{ "pid":12345, "tid":20, "ts":1773491742659647, "dur":5752, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/c7/c7668a01bebb413904a76aa6c7c53ef6.iws.sse" }}
+,{ "pid":12345, "tid":20, "ts":1773491742666837, "dur":3402, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/6b/6bb2181be6df17d5a1bdddec4d309ed9.rsc.sse" }}
+,{ "pid":12345, "tid":20, "ts":1773491742670335, "dur":1985, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/62/626f1630b910dd0c999239d90b5fcf7b.rgb" }}
+,{ "pid":12345, "tid":20, "ts":1773491742673367, "dur":2870, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/4e/4e4f68afa6a324f2aaa977c7949c0a6a.rsc.sse" }}
+,{ "pid":12345, "tid":20, "ts":1773491742676629, "dur":3467, "ph":"X", "name": "CopyFiles",  "args": { "detail":"C:/Users/Abduhu S. Chauhdury/Documents/Unity Projects/Build Artifacts/DeadMail_Data/GI/level0/0f/0f24e02e95c2c943facfadb06421f262.rsc.sse" }}
+,{ "pid":12345, "tid":20, "ts":1773491742680133, "dur":2516261, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1773491745203505, "dur":1416, "ph":"X", "name": "ProfilerWriteOutput" }
+,
